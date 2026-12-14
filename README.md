@@ -14,7 +14,7 @@
 
 ---
 
-![Cat](663613ac5bac500279b4ca7edea8c20a.jpg)
+![Cat](image/663613ac5bac500279b4ca7edea8c20a.jpg)
 
 ---
 
